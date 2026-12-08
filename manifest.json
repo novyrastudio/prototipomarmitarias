@@ -1,0 +1,11 @@
+{
+  "name": "Sabor na Brasa Marmitaria",
+  "short_name": "Sabor na Brasa",
+  "description": "Peça comida caseira feita na brasa.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF7F0",
+  "theme_color": "#F2542D",
+  "icons": [{ "src": "assets/img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

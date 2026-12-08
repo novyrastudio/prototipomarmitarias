@@ -1,0 +1,30 @@
+# Sabor na Brasa Marmitaria
+
+> Marmitaria de comida caseira e churrasco na brasa. Este site é um protótipo demonstrativo; confirme dados, preços e disponibilidade diretamente com a loja.
+
+## Loja
+- Nome: Sabor na Brasa Marmitaria
+- Endereço: Rua das Palmeiras, 120 · Centro
+- Horário: Seg–Sáb · 10h30 às 14h30
+- Entrega estimada: 30–45 min
+- Pedido: https://example.com/
+- Contato: WhatsApp, disponível no site
+
+## Cardápio demonstrativo
+- Marmita da Brasa
+- Frango Grelhado
+- Bife Acebolado
+- Carne de Panela
+- Executivo Brasa
+- Feijoada Completa
+- Suco Natural e Pudim da Vó
+
+## Entrega e pagamento
+- Bairros de exemplo: Centro, Vila Nova, Jardim América e Santa Clara.
+- Taxas, cardápio e preços são configuráveis e devem ser confirmados com a loja.
+- O protótipo simula Pix, cartões e dinheiro; não processa pagamentos.
+
+## Páginas
+- [Cardápio e pedidos](https://example.com/)
+- [Privacidade](https://example.com/privacidade.html)
+- [Termos de uso](https://example.com/termos.html)
